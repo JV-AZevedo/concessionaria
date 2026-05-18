@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Concessionaria</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Carros em Promoção</h1>
+    <div class="banner"></div>
+
+    <form id="formCarros">
+      <label for="modelo">Modelo</label>
+      <input type="text" id="modelo" required>
+
+      <label for="valorI">Valor Convencional</label>
+      <input type = "number" id = "valorI" step="0.01" required>
+
+      <label for="valor">Valor na promoção</label>
+      <input type="number" id="valor" step="0.01" required>
+
+      <button type="submit">Salvar Promoção</button>
+    </form>
+
+    <p id="mensagem"></p>
+
+    <h2>Promoções</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Modelo</th>
+          <th>Valor Convencional</th>
+          <th>Valor em Promoção</th>
+        </tr>
+      </thead>
+      <tbody id="listaCarros"></tbody>
+    </table>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
